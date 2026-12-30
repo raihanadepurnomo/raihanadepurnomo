@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Refresh profile visuals
 
 on:
   schedule:
@@ -16,13 +16,20 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Render custom GitHub statistics
+        run: python3 scripts/profile_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: raihanadepurnomo
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23ffcf97&color_dots=%23171d2c,%23354560,%23627da5,%2395afd8,%23c1d3ff
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ffcf97&color_dots=%23171d2c,%23354560,%23627da5,%2395afd8,%23c1d3ff
 
       - name: Push github-contribution-grid-snake.svg to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
