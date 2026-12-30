@@ -83,15 +83,6 @@ My work spans event platforms, academic systems, and applications for public ins
 
 <a href="https://github.com/raihanadepurnomo?tab=repositories"><img src="https://raw.githubusercontent.com/raihanadepurnomo/raihanadepurnomo/output/github-stats.svg" width="100%" alt="GitHub statistics: contributions during the last year, public repositories, stars on original repositories, longest streak, contribution calendar, and primary languages." /></a>
 
-<details open>
-<summary><strong>A little motion through the contribution grid</strong></summary>
-
-<br />
-
-<img src="https://raw.githubusercontent.com/raihanadepurnomo/raihanadepurnomo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="An animated peach-colored snake travels through a moonlight-blue GitHub contribution grid." />
-
-</details>
-
 <sub>Updated every 12 hours via GitHub Actions. Language shares count original public repositories by their primary language.</sub>
 
 <br /><br />
